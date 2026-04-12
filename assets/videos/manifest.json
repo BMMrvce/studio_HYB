@@ -1,14 +1,14 @@
 [
   {
     "title": "Half Saree Video",
-    "src": "assets/videos/Half Saree Video (1).mp4"
+    "src": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
   },
   {
     "title": "Save The Date",
-    "src": "assets/videos/Save The Date.mp4"
+    "src": "https://storage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
   },
   {
     "title": "Song",
-    "src": "assets/videos/Song.mp4"
+    "src": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
   }
 ]
